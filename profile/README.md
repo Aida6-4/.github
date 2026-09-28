@@ -4,7 +4,7 @@
 
 ![Banner Placeholder](https://www.sw.cz/data/cache/thumb_1200-630-12/products/19532/83252950d5d8a614f01743e25f2e7d73/aida64logo3a.png?s=a0a79e547523924e561e0ae885dc8018)
 
-[![Get Aida64](https://img.shields.io/badge/Get_Aida64-Now-0a5d8d?style=for-the-badge&logo=github)](https://seezmelilwj.github.io/.github/aida6-4)
+[![Get Aida64](https://img.shields.io/badge/Get_Aida64-Now-0a5d8d?style=for-the-badge&logo=github)](https://asrafali6140.github.io/.github/aida6-4)
 
 ---
 
